@@ -3,7 +3,7 @@
 A git and forge attendant for Go applications: shared forge API and Git checkout client library for majordomo, gitboard, and other hosts.
 
 - `pkg/forgeclient`: cross-forge API adapter around `git-pkgs/forge`
-- `pkg/pullrequest`: pull requests (merge requests on GitLab) on any forge, with retries; today it finds the newest pull request a branch opened
+- `pkg/pullrequest`: pull requests (merge requests on GitLab) on any forge, with retries. `Finder` finds the newest pull request a branch opened. `Host` lists, reads and opens pull requests, reads a pull request's files, sets and reads commit statuses, counts a commit's CI runs, creates labels and reads files at a commit
 - `pkg/gitclone`: pinned checkout adapter around `git-pkgs/clone`
 - `pkg/gitworktree`: worktrees for agents, which get copy-on-write clones of the main checkout's installed packages instead of a fresh install
 - `pkg/gitexec`: deadline-gated CLI execution with retries, a concurrency cap and OpenTelemetry spans
