@@ -1,13 +1,12 @@
-# gitvalet ai-copilots
+# gitvalet skills for AI agents
 
 Operator and developer agent pack for the gitvalet module (forge API + git plumbing).
 
-Canonical source lives here. Wiring is done by the AI copilot when you ask it
-to execute [BOOTSTRAP.md](BOOTSTRAP.md).
+Canonical source lives here. Inside this repository, agents find the skills without any setup. A project that uses it links them by following [BOOTSTRAP.md](BOOTSTRAP.md).
 
 **Minimal prompt:**
 
-> Wire gitvalet ai-copilots using BOOTSTRAP.md
+> Link the gitvalet skills using BOOTSTRAP.md
 
 ## Package map
 
