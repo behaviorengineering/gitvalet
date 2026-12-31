@@ -69,8 +69,8 @@ func Run(ctx context.Context, args []string, w io.Writer) int {
 func printAgentGuide(w io.Writer) {
 	writel(w, "gitvalet "+version+": git and forge attendant for Go applications and CI")
 	writel(w, "")
-	writel(w, "Agent docs: AGENTS.md, ai-copilots/README.md, ai-copilots/BOOTSTRAP.md")
-	writel(w, "Operator skill: ai-copilots/skills/gitvalet-operator/SKILL.md")
+	writel(w, "Agent docs: AGENTS.md, .agents/README.md, .agents/BOOTSTRAP.md")
+	writel(w, "Operator skill: .agents/skills/gitvalet-operator/SKILL.md")
 	writel(w, "")
 	writel(w, "Read-only:  inspect, resolve")
 	writel(w, "Materialize: checkout (pinned SHA)")

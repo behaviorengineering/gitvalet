@@ -4,21 +4,19 @@ This module is a Go library and CLI. Humans read [README.md](README.md).
 
 **Load these skills before you operate or extend this module:**
 
-1. [ai-copilots/skills/README.md](ai-copilots/skills/README.md) (index)
-2. [ai-copilots/skills/gitvalet-operator/SKILL.md](ai-copilots/skills/gitvalet-operator/SKILL.md)
-3. [ai-copilots/skills/gitvalet-developer/SKILL.md](ai-copilots/skills/gitvalet-developer/SKILL.md) (when changing packages or tests)
+1. [.agents/skills/README.md](.agents/skills/README.md) (index)
+2. [.agents/skills/gitvalet-operator/SKILL.md](.agents/skills/gitvalet-operator/SKILL.md)
+3. [.agents/skills/gitvalet-developer/SKILL.md](.agents/skills/gitvalet-developer/SKILL.md) (when changing packages or tests)
 
-## Wire host discovery
+## Where agents find the skills
 
-Skills ship under `ai-copilots/`. They are not bound to one agent product.
-Execute [ai-copilots/BOOTSTRAP.md](ai-copilots/BOOTSTRAP.md) in **wire mode**
-to symlink into `.cursor/`, `.github/`, `.claude/`, or `.codex/`.
+Skills live in `.agents/skills/`. Cursor and Codex read that folder themselves, and Claude Code finds each skill through a link in `.claude/skills/`. A project that uses this module links them once with [.agents/BOOTSTRAP.md](.agents/BOOTSTRAP.md).
 
 Resolve the module root when this library is only a Go dependency:
 
 `go list -m -f '{{.Dir}}' github.com/behaviorengineering/gitvalet`
 
-MUST keep host links pointing at this module's `ai-copilots/` tree.
+MUST keep host links pointing at this module's `.agents/` tree.
 MUST NOT copy skill bodies into the host unless links fail and the user approves.
 
 ## Quality gates
